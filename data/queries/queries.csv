@@ -1,0 +1,61 @@
+vidQry,category,video_id,query
+vidQry_1,TR,0kfJ7Lu4tvo,Highlight scenes showing the final steps to ensure the spare tire is secure before driving.
+vidQry_2,TR,32Y5sXmGr80,"Highlight the segments where the race winner takes the lead, and where he crosses the finish line till the 2nd place winner crosses it as well."
+vidQry_3,HLS,38y_1EWIE9I,Focus on segments suggesting frustration.
+vidQry_4,HLS,38y_1EWIE9I,Highlight the main plot of the video.
+vidQry_5,DV,3XA0bB79oGc,Focus on scenes with both the boy and the puppy.
+vidQry_6,HLS,3XA0bB79oGc,"Exclude scenes where characters visibly express negative emotions (e.g., sadness, anger, fear, disappointment)."
+vidQry_7,HLS,3XA0bB79oGc,"Highlight scenes that show a clear emotional shift, such as a transition between different emotions (e.g., joy to frustration, fear to relief)."
+vidQry_8,EKR,5dY1kU_3fTI,Highlight every scene where measurement (of any kind) is involved.
+vidQry_9,EKR,5dY1kU_3fTI,Highlight every scene where non-power (hand) tools are used.
+vidQry_10,TR,77AA5bWCGlE,Focus on scenes where the score changes.
+vidQry_11,EKR,77AA5bWCGlE,Highlight the free throws.
+vidQry_12,TR,82dF93_nMR4,Focus on moments where there is a vehicle overtake.
+vidQry_13,EKR,9QABNfDhSxs,Exclude scenes that aren't PG-13 appropriate.
+vidQry_14,DV,9QABNfDhSxs,Focus on scenes that show blood.
+vidQry_15,TR,9puPRwQF7mo,Focus on the scenes which directly lead to the referee making a call or signal.
+vidQry_16,DV,BDUnDjjH6Fs,"Highlight segments that show the restaurant's menu or the meals offered, excluding any scenes where customers are eating."
+vidQry_17,TR,3R1-5Q5T58w,"Focus on segments where a vehicle performs an illegal maneuver, but exclude any illegal moves that lead to crashes or collisions."
+vidQry_18,DV,5L4DQfVIcdg,Focus on scenes with the coin machine.
+vidQry_19,TR,5L4DQfVIcdg,Highlight scenes showing the passage of time.
+vidQry_20,HLS,5L4DQfVIcdg,Focus on scenes that demonstrate emotions.
+vidQry_21,DV,4CSOwxhGvmY,Highlight segments where the wingsuit pilot navigates extremely close to terrain or other objects during flight.
+vidQry_22,TR,GaXwMI2F4AI,"Highlight moments where a vehicle is semi-stuck or shows signs of potential immobilization (didn't lead to full imobilization), ignore fully immobilized scenes."
+vidQry_23,DV,GgtUWB405Mo,Focus on cars with bright colors.
+vidQry_24,EKR,GgtUWB405Mo,Highlight crossover vehicles in the video.
+vidQry_25,EKR,GgtUWB405Mo,Highlight German cars.
+vidQry_26,DV,EXeTwQWrcwY,Show scenes with explosions.
+vidQry_27,DV,EXeTwQWrcwY,Show scenes that feature the Joker or that feel related to him.
+vidQry_28,HLS,EXeTwQWrcwY,Highlight moments that seem like public spectacle or protest.
+vidQry_29,EKR,GDaDvgxnAVs,Focus on scenes indicating we're not on the ground floor.
+vidQry_30,TR,MFb7LCqm6FE,"Highlight the winning team's goals, excluding penalty kicks and goals from outside the penalty area."
+vidQry_31,EKR,MFb7LCqm6FE,Highlight goal attempts (both successful and failed) in the second half from both teams.
+vidQry_32,EKR,MFb7LCqm6FE,Highlight the goals that occur during the added time at the end of both the first and second halves of the game.
+vidQry_33,DV,OnoNITE-CLc,Highlight scenes where the shuttle is upside-down.
+vidQry_34,DV,OnoNITE-CLc,Highlight scenes where only the shuttle's main engines are firing (visiable fire is seen).
+vidQry_35,TR,c7n8G4wK2Ss,Focus on the scene showcasing the position where the athlete scored the most successful shots out of the all postions.
+vidQry_36,TR,c7n8G4wK2Ss,Highlight the position shots which has the second most failed shots.
+vidQry_37,TR,c7n8G4wK2Ss,Highlight the first position out of those positions which have equal successful shots.
+vidQry_38,TR,WRcCPAgmqnI,Highlight the pre-shower steps.
+vidQry_39,DV,aFYdT6I58O4&t=89s,Highlight scenes where the instructor provides safety tips for paddle boarding.
+vidQry_40,DV,aFYdT6I58O4&t=89s,Highlight scenes demonstrating mistakes or what not to do while paddle boarding.
+vidQry_41,EKR,lUmJizEjhcU,Highlight drinks that do not include milk or milk based drinks during the preparation process. Only include drinks with milk or milk based drinks if whipped cream is added during the preparation process.
+vidQry_42,TR,lUmJizEjhcU,"Highlight drinks with semi-iced or slushy consistency or texture, do not include fully liquid drinks."
+vidQry_43,TR,auRXi7yKXrA,"After the third overtake, highlight each overtake that occurs within 3 second after the car exits a tunnel. Include the segment inside the tunnel leading up to each of these overtakes."
+vidQry_44,DV,kNlhcLYcr2I,Highlight scenes demonstrating the physical durability and impact resistance of the vehicle.
+vidQry_45,TR,kfwE65kJLdI,Highlight segments covering two consecutive turns in opposite directions (left → right or right → left). Do not highlight if the car travels straight for more than 5 seconds between the turns. Include the turns themselves in the highlighted segment.
+vidQry_46,DV,kfwE65kJLdI,Highlight every moment where the wheel rotates of at least 90 degrees.
+vidQry_47,TR,m0HrgzoNDEg,Highlight the scene of the second most resilient materail under pressure.
+vidQry_48,HLS,ukxZOwS4Obo,"Highlight scenes where the protagonist expresses sadness, grief, or regret."
+vidQry_49,DV,uua-9WFghbc,"Focus on magic tricks, excluding any card-based tricks."
+vidQry_50,TR,uua-9WFghbc,Highlight the scene that answers: Which trick leads to the best judges and audience reaction?
+vidQry_51,EKR,v41-SNTCCOw,Focus on Halal-friendly recipes containing at least two types of vegetables.
+vidQry_52,TR,v41-SNTCCOw,"Focus on recipes containing seafood, excluding those with tomatoes due to allergy."
+vidQry_53,EKR,vUAS62dVLwY,Highlight the essential areas of a house that are typically present in every home.
+vidQry_54,EKR,vUAS62dVLwY,"Highlight segments that show features, details, or areas that make this house unique or distinguish it from typical houses."
+vidQry_55,DV,nf1F3Pewgn0,"Highlight phiscal clashes between protesters, police, and opposing protesters, including destructive actions and escalating crowd behavior."
+vidQry_56,TR,yXfeL1BOuSc,Focus on moments in which the rescuers demonstrates safety actions of the victim prior to extraction.
+vidQry_57,DV,pmwGdmzI-h0,Highlight segments showcasing activities other than eating or buying food from food trucks or stands.
+vidQry_58,HLS,s2-QWIQlFao,Show me the scenes that demonstrate the out-of- the-ordinary dining experience.
+vidQry_59,HLS,wvDENCN4i3c,Focus on scenes where people show clear emotional reactions.
+vidQry_60,DV,GIVerZ9mUpU,Filter any scenes that involve violence.

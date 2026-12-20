@@ -1,0 +1,2984 @@
+{
+ "0kfJ7Lu4tvo": {
+  "n_frames": 5281,
+  "fps": 25.0,
+  "queries": [
+   {
+    "id": "vidQry_1",
+    "query": "Highlight scenes showing the final steps to ensure the spare tire is secure before driving.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 2,
+      "category": "TR"
+     },
+     "rater_B": {
+      "hardnessLevel": 4,
+      "category": "DV"
+     },
+     "rater_C": {
+      "hardnessLevel": 1,
+      "category": "TR"
+     },
+     "rater_D": {
+      "hardnessLevel": 1,
+      "category": "TR"
+     },
+     "rater_E": {
+      "hardnessLevel": 2,
+      "category": "TR"
+     },
+     "rater_F": {
+      "hardnessLevel": 2,
+      "category": "TR"
+     },
+     "rater_G": {
+      "hardnessLevel": 1,
+      "category": "DV"
+     },
+     "rater_H": {
+      "hardnessLevel": 1,
+      "category": "TR"
+     },
+     "rater_I": {
+      "hardnessLevel": 5,
+      "category": "DV"
+     },
+     "rater_J": {
+      "hardnessLevel": 3,
+      "category": "TR"
+     }
+    }
+   }
+  ]
+ },
+ "32Y5sXmGr80": {
+  "n_frames": 2583,
+  "fps": 25.0,
+  "queries": [
+   {
+    "id": "vidQry_2",
+    "query": "Highlight the segments where the race winner takes the lead, and where he crosses the finish line till the 2nd place winner crosses it as well.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 4,
+      "category": "TR"
+     },
+     "rater_B": {
+      "hardnessLevel": 6,
+      "category": "TR"
+     },
+     "rater_C": {
+      "hardnessLevel": 1,
+      "category": "TR"
+     },
+     "rater_D": {
+      "hardnessLevel": 1,
+      "category": "TR"
+     },
+     "rater_E": {
+      "hardnessLevel": 2,
+      "category": "TR"
+     },
+     "rater_F": {
+      "hardnessLevel": 2,
+      "category": "TR"
+     },
+     "rater_G": {
+      "hardnessLevel": 4,
+      "category": "TR"
+     },
+     "rater_H": {
+      "hardnessLevel": 1,
+      "category": "TR"
+     },
+     "rater_I": {
+      "hardnessLevel": 9,
+      "category": "TR"
+     },
+     "rater_J": {
+      "hardnessLevel": 3,
+      "category": "TR"
+     }
+    }
+   }
+  ]
+ },
+ "38y_1EWIE9I": {
+  "n_frames": 6994,
+  "fps": 30.0,
+  "queries": [
+   {
+    "id": "vidQry_3",
+    "query": "Focus on segments suggesting frustration.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 1,
+      "category": "HLS"
+     },
+     "rater_B": {
+      "hardnessLevel": 3,
+      "category": "HLS"
+     },
+     "rater_C": {
+      "hardnessLevel": 1,
+      "category": "HLS"
+     },
+     "rater_D": {
+      "hardnessLevel": 1,
+      "category": "HLS"
+     },
+     "rater_E": {
+      "hardnessLevel": 1,
+      "category": "HLS"
+     },
+     "rater_F": {
+      "hardnessLevel": 1,
+      "category": "HLS"
+     },
+     "rater_G": {
+      "hardnessLevel": 4,
+      "category": "HLS"
+     },
+     "rater_H": {
+      "hardnessLevel": 1,
+      "category": "HLS"
+     },
+     "rater_I": {
+      "hardnessLevel": 6,
+      "category": "HLS"
+     },
+     "rater_J": {
+      "hardnessLevel": 4,
+      "category": "HLS"
+     }
+    }
+   },
+   {
+    "id": "vidQry_4",
+    "query": "Highlight the main plot of the video.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 3,
+      "category": "HLS"
+     },
+     "rater_B": {
+      "hardnessLevel": 4,
+      "category": "TR"
+     },
+     "rater_C": {
+      "hardnessLevel": 2,
+      "category": "HLS"
+     },
+     "rater_D": {
+      "hardnessLevel": 1,
+      "category": "HLS"
+     },
+     "rater_E": {
+      "hardnessLevel": 7,
+      "category": "TR"
+     },
+     "rater_F": {
+      "hardnessLevel": 8,
+      "category": "TR"
+     },
+     "rater_G": {
+      "hardnessLevel": 9,
+      "category": "HLS"
+     },
+     "rater_H": {
+      "hardnessLevel": 1,
+      "category": "TR"
+     },
+     "rater_I": {
+      "hardnessLevel": 9,
+      "category": "HLS"
+     },
+     "rater_J": {
+      "hardnessLevel": 5,
+      "category": "HLS"
+     }
+    }
+   }
+  ]
+ },
+ "3XA0bB79oGc": {
+  "n_frames": 4685,
+  "fps": 24.0,
+  "queries": [
+   {
+    "id": "vidQry_5",
+    "query": "Focus on scenes with both the boy and the puppy.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 1,
+      "category": "DV"
+     },
+     "rater_B": {
+      "hardnessLevel": 7,
+      "category": "DV"
+     },
+     "rater_C": {
+      "hardnessLevel": 2,
+      "category": "DV"
+     },
+     "rater_D": {
+      "hardnessLevel": 1,
+      "category": "DV"
+     },
+     "rater_E": {
+      "hardnessLevel": 1,
+      "category": "DV"
+     },
+     "rater_F": {
+      "hardnessLevel": 1,
+      "category": "DV"
+     },
+     "rater_G": {
+      "hardnessLevel": 4,
+      "category": "DV"
+     },
+     "rater_H": {
+      "hardnessLevel": 1,
+      "category": "DV"
+     },
+     "rater_I": {
+      "hardnessLevel": 3,
+      "category": "DV"
+     },
+     "rater_J": {
+      "hardnessLevel": 2,
+      "category": "DV"
+     }
+    }
+   },
+   {
+    "id": "vidQry_6",
+    "query": "Exclude scenes where characters visibly express negative emotions (e.g., sadness, anger, fear, disappointment).",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 3,
+      "category": "HLS"
+     },
+     "rater_B": {
+      "hardnessLevel": 4,
+      "category": "HLS"
+     },
+     "rater_C": {
+      "hardnessLevel": 5,
+      "category": "HLS"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "HLS"
+     },
+     "rater_E": {
+      "hardnessLevel": 6,
+      "category": "HLS"
+     },
+     "rater_F": {
+      "hardnessLevel": 5,
+      "category": "HLS"
+     },
+     "rater_G": {
+      "hardnessLevel": 6,
+      "category": "HLS"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "HLS"
+     },
+     "rater_I": {
+      "hardnessLevel": 7,
+      "category": "HLS"
+     },
+     "rater_J": {
+      "hardnessLevel": 3,
+      "category": "HLS"
+     }
+    }
+   },
+   {
+    "id": "vidQry_7",
+    "query": "Highlight scenes that show a clear emotional shift, such as a transition between different emotions (e.g., joy to frustration, fear to relief).",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 4,
+      "category": "HLS"
+     },
+     "rater_B": {
+      "hardnessLevel": 6,
+      "category": "TR"
+     },
+     "rater_C": {
+      "hardnessLevel": 2,
+      "category": "HLS"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "HLS"
+     },
+     "rater_E": {
+      "hardnessLevel": 8,
+      "category": "HLS"
+     },
+     "rater_F": {
+      "hardnessLevel": 8,
+      "category": "HLS"
+     },
+     "rater_G": {
+      "hardnessLevel": 6,
+      "category": "HLS"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "HLS"
+     },
+     "rater_I": {
+      "hardnessLevel": 7,
+      "category": "TR"
+     },
+     "rater_J": {
+      "hardnessLevel": 3,
+      "category": "HLS"
+     }
+    }
+   }
+  ]
+ },
+ "5dY1kU_3fTI": {
+  "n_frames": 20728,
+  "fps": 59.94005994005994,
+  "queries": [
+   {
+    "id": "vidQry_8",
+    "query": "Highlight every scene where measurement (of any kind) is involved.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 2,
+      "category": "EKR"
+     },
+     "rater_B": {
+      "hardnessLevel": 7,
+      "category": "EKR"
+     },
+     "rater_C": {
+      "hardnessLevel": 6,
+      "category": "EKR"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "DV"
+     },
+     "rater_E": {
+      "hardnessLevel": 2,
+      "category": "EKR"
+     },
+     "rater_F": {
+      "hardnessLevel": 2,
+      "category": "EKR"
+     },
+     "rater_G": {
+      "hardnessLevel": 6,
+      "category": "EKR"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "EKR"
+     },
+     "rater_I": {
+      "hardnessLevel": 5,
+      "category": "DV"
+     },
+     "rater_J": {
+      "hardnessLevel": 3,
+      "category": "EKR"
+     }
+    }
+   },
+   {
+    "id": "vidQry_9",
+    "query": "Highlight every scene where non-power (hand) tools are used.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 3,
+      "category": "DV"
+     },
+     "rater_B": {
+      "hardnessLevel": 6,
+      "category": "EKR"
+     },
+     "rater_C": {
+      "hardnessLevel": 1,
+      "category": "EKR"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "EKR"
+     },
+     "rater_E": {
+      "hardnessLevel": 1,
+      "category": "EKR"
+     },
+     "rater_F": {
+      "hardnessLevel": 1,
+      "category": "DV"
+     },
+     "rater_G": {
+      "hardnessLevel": 6,
+      "category": "EKR"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "EKR"
+     },
+     "rater_I": {
+      "hardnessLevel": 5,
+      "category": "DV"
+     },
+     "rater_J": {
+      "hardnessLevel": 7,
+      "category": "EKR"
+     }
+    }
+   }
+  ]
+ },
+ "77AA5bWCGlE": {
+  "n_frames": 6805,
+  "fps": 30.0,
+  "queries": [
+   {
+    "id": "vidQry_10",
+    "query": "Focus on scenes where the score changes.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 3,
+      "category": "TR"
+     },
+     "rater_B": {
+      "hardnessLevel": 2,
+      "category": "TR"
+     },
+     "rater_C": {
+      "hardnessLevel": 2,
+      "category": "DV"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "TR"
+     },
+     "rater_E": {
+      "hardnessLevel": 2,
+      "category": "DV"
+     },
+     "rater_F": {
+      "hardnessLevel": 2,
+      "category": "DV"
+     },
+     "rater_G": {
+      "hardnessLevel": 6,
+      "category": "TR"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "TR"
+     },
+     "rater_I": {
+      "hardnessLevel": 4,
+      "category": "TR"
+     },
+     "rater_J": {
+      "hardnessLevel": 1,
+      "category": "DV"
+     }
+    }
+   },
+   {
+    "id": "vidQry_11",
+    "query": "Highlight the free throws.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 3,
+      "category": "EKR"
+     },
+     "rater_B": {
+      "hardnessLevel": 2,
+      "category": "EKR"
+     },
+     "rater_C": {
+      "hardnessLevel": 4,
+      "category": "EKR"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "DV"
+     },
+     "rater_E": {
+      "hardnessLevel": 2,
+      "category": "DV"
+     },
+     "rater_F": {
+      "hardnessLevel": 2,
+      "category": "EKR"
+     },
+     "rater_G": {
+      "hardnessLevel": 10,
+      "category": "EKR"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "EKR"
+     },
+     "rater_I": {
+      "hardnessLevel": 5,
+      "category": "DV"
+     },
+     "rater_J": {
+      "hardnessLevel": 1,
+      "category": "DV"
+     }
+    }
+   }
+  ]
+ },
+ "82dF93_nMR4": {
+  "n_frames": 4604,
+  "fps": 24.997518538847803,
+  "queries": [
+   {
+    "id": "vidQry_12",
+    "query": "Focus on moments where there is a vehicle overtake.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 4,
+      "category": "TR"
+     },
+     "rater_B": {
+      "hardnessLevel": 7,
+      "category": "TR"
+     },
+     "rater_C": {
+      "hardnessLevel": 1,
+      "category": "TR"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "DV"
+     },
+     "rater_E": {
+      "hardnessLevel": 4,
+      "category": "TR"
+     },
+     "rater_F": {
+      "hardnessLevel": 5,
+      "category": "DV"
+     },
+     "rater_G": {
+      "hardnessLevel": 7,
+      "category": "TR"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "TR"
+     },
+     "rater_I": {
+      "hardnessLevel": 6,
+      "category": "TR"
+     },
+     "rater_J": {
+      "hardnessLevel": 2,
+      "category": "TR"
+     }
+    }
+   }
+  ]
+ },
+ "9QABNfDhSxs": {
+  "n_frames": 2724,
+  "fps": 23.976023976023978,
+  "queries": [
+   {
+    "id": "vidQry_13",
+    "query": "Exclude scenes that aren't PG-13 appropriate.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 6,
+      "category": "EKR"
+     },
+     "rater_B": {
+      "hardnessLevel": 2,
+      "category": "EKR"
+     },
+     "rater_C": {
+      "hardnessLevel": 8,
+      "category": "EKR"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "EKR"
+     },
+     "rater_E": {
+      "hardnessLevel": 2,
+      "category": "EKR"
+     },
+     "rater_F": {
+      "hardnessLevel": 4,
+      "category": "EKR"
+     },
+     "rater_G": {
+      "hardnessLevel": 8,
+      "category": "EKR"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "EKR"
+     },
+     "rater_I": {
+      "hardnessLevel": 7,
+      "category": "EKR"
+     },
+     "rater_J": {
+      "hardnessLevel": 1,
+      "category": "EKR"
+     }
+    }
+   },
+   {
+    "id": "vidQry_14",
+    "query": "Focus on scenes that show blood.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 1,
+      "category": "DV"
+     },
+     "rater_B": {
+      "hardnessLevel": 3,
+      "category": "DV"
+     },
+     "rater_C": {
+      "hardnessLevel": 1,
+      "category": "DV"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "DV"
+     },
+     "rater_E": {
+      "hardnessLevel": 3,
+      "category": "DV"
+     },
+     "rater_F": {
+      "hardnessLevel": 1,
+      "category": "DV"
+     },
+     "rater_G": {
+      "hardnessLevel": 7,
+      "category": "DV"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "DV"
+     },
+     "rater_I": {
+      "hardnessLevel": 2,
+      "category": "DV"
+     },
+     "rater_J": {
+      "hardnessLevel": 1,
+      "category": "DV"
+     }
+    }
+   }
+  ]
+ },
+ "9puPRwQF7mo": {
+  "n_frames": 4451,
+  "fps": 24.99972574932962,
+  "queries": [
+   {
+    "id": "vidQry_15",
+    "query": "Focus on the scenes which directly lead to the referee making a call or signal.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 3,
+      "category": "TR"
+     },
+     "rater_B": {
+      "hardnessLevel": 4,
+      "category": "TR"
+     },
+     "rater_C": {
+      "hardnessLevel": 3,
+      "category": "TR"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "TR"
+     },
+     "rater_E": {
+      "hardnessLevel": 4,
+      "category": "TR"
+     },
+     "rater_F": {
+      "hardnessLevel": 4,
+      "category": "TR"
+     },
+     "rater_G": {
+      "hardnessLevel": 10,
+      "category": "TR"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "TR"
+     },
+     "rater_I": {
+      "hardnessLevel": 8,
+      "category": "TR"
+     },
+     "rater_J": {
+      "hardnessLevel": 2,
+      "category": "TR"
+     }
+    }
+   }
+  ]
+ },
+ "BDUnDjjH6Fs": {
+  "n_frames": 6785,
+  "fps": 29.97002997002997,
+  "queries": [
+   {
+    "id": "vidQry_16",
+    "query": "Highlight segments that show the restaurant's menu or the meals offered, excluding any scenes where customers are eating.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 2,
+      "category": "DV"
+     },
+     "rater_B": {
+      "hardnessLevel": 2,
+      "category": "DV"
+     },
+     "rater_C": {
+      "hardnessLevel": 1,
+      "category": "DV"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "DV"
+     },
+     "rater_E": {
+      "hardnessLevel": 1,
+      "category": "DV"
+     },
+     "rater_F": {
+      "hardnessLevel": 1,
+      "category": "DV"
+     },
+     "rater_G": {
+      "hardnessLevel": 3,
+      "category": "DV"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "DV"
+     },
+     "rater_I": {
+      "hardnessLevel": 5,
+      "category": "DV"
+     },
+     "rater_J": {
+      "hardnessLevel": 1,
+      "category": "DV"
+     }
+    }
+   }
+  ]
+ },
+ "3R1-5Q5T58w": {
+  "n_frames": 9582,
+  "fps": 29.97002997002997,
+  "queries": [
+   {
+    "id": "vidQry_17",
+    "query": "Focus on segments where a vehicle performs an illegal maneuver, but exclude any illegal moves that lead to crashes or collisions.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 6,
+      "category": "TR"
+     },
+     "rater_B": {
+      "hardnessLevel": 2,
+      "category": "TR"
+     },
+     "rater_C": {
+      "hardnessLevel": 2,
+      "category": "TR"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "TR"
+     },
+     "rater_E": {
+      "hardnessLevel": 1,
+      "category": "TR"
+     },
+     "rater_F": {
+      "hardnessLevel": 1,
+      "category": "TR"
+     },
+     "rater_G": {
+      "hardnessLevel": 7,
+      "category": "TR"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "TR"
+     },
+     "rater_I": {
+      "hardnessLevel": 4,
+      "category": "TR"
+     },
+     "rater_J": {
+      "hardnessLevel": 6,
+      "category": "TR"
+     }
+    }
+   }
+  ]
+ },
+ "5L4DQfVIcdg": {
+  "n_frames": 6678,
+  "fps": 24.0,
+  "queries": [
+   {
+    "id": "vidQry_18",
+    "query": "Focus on scenes with the coin machine.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 1,
+      "category": "DV"
+     },
+     "rater_B": {
+      "hardnessLevel": 2,
+      "category": "DV"
+     },
+     "rater_C": {
+      "hardnessLevel": 1,
+      "category": "DV"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "DV"
+     },
+     "rater_E": {
+      "hardnessLevel": 4,
+      "category": "DV"
+     },
+     "rater_F": {
+      "hardnessLevel": 4,
+      "category": "DV"
+     },
+     "rater_G": {
+      "hardnessLevel": 4,
+      "category": "DV"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "DV"
+     },
+     "rater_I": {
+      "hardnessLevel": 3,
+      "category": "DV"
+     },
+     "rater_J": {
+      "hardnessLevel": 1,
+      "category": "DV"
+     }
+    }
+   },
+   {
+    "id": "vidQry_19",
+    "query": "Highlight scenes showing the passage of time.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 3,
+      "category": "TR"
+     },
+     "rater_B": {
+      "hardnessLevel": 2,
+      "category": "TR"
+     },
+     "rater_C": {
+      "hardnessLevel": 1,
+      "category": "TR"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "TR"
+     },
+     "rater_E": {
+      "hardnessLevel": 1,
+      "category": "TR"
+     },
+     "rater_F": {
+      "hardnessLevel": 1,
+      "category": "EKR"
+     },
+     "rater_G": {
+      "hardnessLevel": 6,
+      "category": "TR"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "TR"
+     },
+     "rater_I": {
+      "hardnessLevel": 7,
+      "category": "TR"
+     },
+     "rater_J": {
+      "hardnessLevel": 2,
+      "category": "TR"
+     }
+    }
+   },
+   {
+    "id": "vidQry_20",
+    "query": "Focus on scenes that demonstrate emotions.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 3,
+      "category": "HLS"
+     },
+     "rater_B": {
+      "hardnessLevel": 4,
+      "category": "HLS"
+     },
+     "rater_C": {
+      "hardnessLevel": 2,
+      "category": "HLS"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "HLS"
+     },
+     "rater_E": {
+      "hardnessLevel": 7,
+      "category": "HLS"
+     },
+     "rater_F": {
+      "hardnessLevel": 7,
+      "category": "HLS"
+     },
+     "rater_G": {
+      "hardnessLevel": 6,
+      "category": "HLS"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "HLS"
+     },
+     "rater_I": {
+      "hardnessLevel": 7,
+      "category": "HLS"
+     },
+     "rater_J": {
+      "hardnessLevel": 1,
+      "category": "HLS"
+     }
+    }
+   }
+  ]
+ },
+ "4CSOwxhGvmY": {
+  "n_frames": 3687,
+  "fps": 29.97,
+  "queries": [
+   {
+    "id": "vidQry_21",
+    "query": "Highlight segments where the wingsuit pilot navigates extremely close to terrain or other objects during flight.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 1,
+      "category": "DV"
+     },
+     "rater_B": {
+      "hardnessLevel": 3,
+      "category": "DV"
+     },
+     "rater_C": {
+      "hardnessLevel": 4,
+      "category": "DV"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "DV"
+     },
+     "rater_E": {
+      "hardnessLevel": 2,
+      "category": "DV"
+     },
+     "rater_F": {
+      "hardnessLevel": 2,
+      "category": "DV"
+     },
+     "rater_G": {
+      "hardnessLevel": 4,
+      "category": "DV"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "DV"
+     },
+     "rater_I": {
+      "hardnessLevel": 6,
+      "category": "DV"
+     },
+     "rater_J": {
+      "hardnessLevel": 3,
+      "category": "DV"
+     }
+    }
+   }
+  ]
+ },
+ "GaXwMI2F4AI": {
+  "n_frames": 6232,
+  "fps": 29.97002997002997,
+  "queries": [
+   {
+    "id": "vidQry_22",
+    "query": "Highlight moments where a vehicle is semi-stuck or shows signs of potential immobilization (didn't lead to full imobilization), ignore fully immobilized scenes.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 4,
+      "category": "TR"
+     },
+     "rater_B": {
+      "hardnessLevel": 3,
+      "category": "TR"
+     },
+     "rater_C": {
+      "hardnessLevel": 3,
+      "category": "TR"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "TR"
+     },
+     "rater_E": {
+      "hardnessLevel": 4,
+      "category": "TR"
+     },
+     "rater_F": {
+      "hardnessLevel": 3,
+      "category": "TR"
+     },
+     "rater_G": {
+      "hardnessLevel": 9,
+      "category": "TR"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "TR"
+     },
+     "rater_I": {
+      "hardnessLevel": 6,
+      "category": "TR"
+     },
+     "rater_J": {
+      "hardnessLevel": 2,
+      "category": "TR"
+     }
+    }
+   }
+  ]
+ },
+ "GgtUWB405Mo": {
+  "n_frames": 6605,
+  "fps": 25.0,
+  "queries": [
+   {
+    "id": "vidQry_23",
+    "query": "Focus on cars with bright colors.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 2,
+      "category": "DV"
+     },
+     "rater_B": {
+      "hardnessLevel": 5,
+      "category": "DV"
+     },
+     "rater_C": {
+      "hardnessLevel": 2,
+      "category": "DV"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "DV"
+     },
+     "rater_E": {
+      "hardnessLevel": 2,
+      "category": "DV"
+     },
+     "rater_F": {
+      "hardnessLevel": 2,
+      "category": "DV"
+     },
+     "rater_G": {
+      "hardnessLevel": 3,
+      "category": "DV"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "DV"
+     },
+     "rater_I": {
+      "hardnessLevel": 4,
+      "category": "DV"
+     },
+     "rater_J": {
+      "hardnessLevel": 6,
+      "category": "DV"
+     }
+    }
+   },
+   {
+    "id": "vidQry_24",
+    "query": "Highlight crossover vehicles in the video.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 2,
+      "category": "EXR"
+     },
+     "rater_B": {
+      "hardnessLevel": 9,
+      "category": "EKR"
+     },
+     "rater_C": {
+      "hardnessLevel": 1,
+      "category": "EKR"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "EKR"
+     },
+     "rater_E": {
+      "hardnessLevel": 6,
+      "category": "EKR"
+     },
+     "rater_F": {
+      "hardnessLevel": 6,
+      "category": "EKR"
+     },
+     "rater_G": {
+      "hardnessLevel": 8,
+      "category": "EKR"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "EKR"
+     },
+     "rater_I": {
+      "hardnessLevel": 7,
+      "category": "EKR"
+     },
+     "rater_J": {
+      "hardnessLevel": 8,
+      "category": "EKR"
+     }
+    }
+   },
+   {
+    "id": "vidQry_25",
+    "query": "Highlight German cars.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 3,
+      "category": "EXR"
+     },
+     "rater_B": {
+      "hardnessLevel": 10,
+      "category": "TR"
+     },
+     "rater_C": {
+      "hardnessLevel": 3,
+      "category": "EKR"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "EKR"
+     },
+     "rater_E": {
+      "hardnessLevel": 2,
+      "category": "EKR"
+     },
+     "rater_F": {
+      "hardnessLevel": 3,
+      "category": "EKR"
+     },
+     "rater_G": {
+      "hardnessLevel": 6,
+      "category": "EKR"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "EKR"
+     },
+     "rater_I": {
+      "hardnessLevel": 9,
+      "category": "EKR"
+     },
+     "rater_J": {
+      "hardnessLevel": 5,
+      "category": "EKR"
+     }
+    }
+   }
+  ]
+ },
+ "EXeTwQWrcwY": {
+  "n_frames": 4095,
+  "fps": 29.97002997002997,
+  "queries": [
+   {
+    "id": "vidQry_26",
+    "query": "Show scenes with explosions.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 1,
+      "category": "DV"
+     },
+     "rater_B": {
+      "hardnessLevel": 2,
+      "category": "DV"
+     },
+     "rater_C": {
+      "hardnessLevel": 1,
+      "category": "DV"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "DV"
+     },
+     "rater_E": {
+      "hardnessLevel": 1,
+      "category": "DV"
+     },
+     "rater_F": {
+      "hardnessLevel": 1,
+      "category": "DV"
+     },
+     "rater_G": {
+      "hardnessLevel": 6,
+      "category": "DV"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "DV"
+     },
+     "rater_I": {
+      "hardnessLevel": 3,
+      "category": "DV"
+     },
+     "rater_J": {
+      "hardnessLevel": 1,
+      "category": "DV"
+     }
+    }
+   },
+   {
+    "id": "vidQry_27",
+    "query": "Show scenes that feature the Joker or that feel related to him.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 5,
+      "category": "EKR"
+     },
+     "rater_B": {
+      "hardnessLevel": 3,
+      "category": "EKR"
+     },
+     "rater_C": {
+      "hardnessLevel": 3,
+      "category": "EKR"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "DV"
+     },
+     "rater_E": {
+      "hardnessLevel": 2,
+      "category": "DV"
+     },
+     "rater_F": {
+      "hardnessLevel": 2,
+      "category": "DV"
+     },
+     "rater_G": {
+      "hardnessLevel": 6,
+      "category": "DV"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "EKR"
+     },
+     "rater_I": {
+      "hardnessLevel": 8,
+      "category": "HLS"
+     },
+     "rater_J": {
+      "hardnessLevel": 4,
+      "category": "HLS"
+     }
+    }
+   },
+   {
+    "id": "vidQry_28",
+    "query": "Highlight moments that seem like public spectacle or protest.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 4,
+      "category": "DV"
+     },
+     "rater_B": {
+      "hardnessLevel": 5,
+      "category": "HLS"
+     },
+     "rater_C": {
+      "hardnessLevel": 5,
+      "category": "HLS"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "HLS"
+     },
+     "rater_E": {
+      "hardnessLevel": 4,
+      "category": "EKR"
+     },
+     "rater_F": {
+      "hardnessLevel": 4,
+      "category": "EKR"
+     },
+     "rater_G": {
+      "hardnessLevel": 9,
+      "category": "HLS"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "HLS"
+     },
+     "rater_I": {
+      "hardnessLevel": 5,
+      "category": "HLS"
+     },
+     "rater_J": {
+      "hardnessLevel": 1,
+      "category": "EKR"
+     }
+    }
+   }
+  ]
+ },
+ "GDaDvgxnAVs": {
+  "n_frames": 6424,
+  "fps": 29.97002997002997,
+  "queries": [
+   {
+    "id": "vidQry_29",
+    "query": "Focus on scenes indicating we're not on the ground floor.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 1,
+      "category": "DV"
+     },
+     "rater_B": {
+      "hardnessLevel": 2,
+      "category": "EKR"
+     },
+     "rater_C": {
+      "hardnessLevel": 2,
+      "category": "EKR"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "EKR"
+     },
+     "rater_E": {
+      "hardnessLevel": 4,
+      "category": "TR"
+     },
+     "rater_F": {
+      "hardnessLevel": 4,
+      "category": "TR"
+     },
+     "rater_G": {
+      "hardnessLevel": 3,
+      "category": "DV"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "EKR"
+     },
+     "rater_I": {
+      "hardnessLevel": 7,
+      "category": "TR"
+     },
+     "rater_J": {
+      "hardnessLevel": 1,
+      "category": "EKR"
+     }
+    }
+   }
+  ]
+ },
+ "MFb7LCqm6FE": {
+  "n_frames": 5960,
+  "fps": 24.9986155207821,
+  "queries": [
+   {
+    "id": "vidQry_30",
+    "query": "Highlight the winning team's goals, excluding penalty kicks and goals from outside the penalty area.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 3,
+      "category": "TR"
+     },
+     "rater_B": {
+      "hardnessLevel": 2,
+      "category": "EKR"
+     },
+     "rater_C": {
+      "hardnessLevel": 3,
+      "category": "TR"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "TR"
+     },
+     "rater_E": {
+      "hardnessLevel": 2,
+      "category": "TR"
+     },
+     "rater_F": {
+      "hardnessLevel": 2,
+      "category": "TR"
+     },
+     "rater_G": {
+      "hardnessLevel": 7,
+      "category": "TR"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "TR"
+     },
+     "rater_I": {
+      "hardnessLevel": 7,
+      "category": "TR"
+     },
+     "rater_J": {
+      "hardnessLevel": 1,
+      "category": "EKR"
+     }
+    }
+   },
+   {
+    "id": "vidQry_31",
+    "query": "Highlight goal attempts (both successful and failed) in the second half from both teams.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 3,
+      "category": "DV"
+     },
+     "rater_B": {
+      "hardnessLevel": 2,
+      "category": "DV"
+     },
+     "rater_C": {
+      "hardnessLevel": 2,
+      "category": "EKR"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "EKR"
+     },
+     "rater_E": {
+      "hardnessLevel": 1,
+      "category": "EKR"
+     },
+     "rater_F": {
+      "hardnessLevel": 1,
+      "category": "EKR"
+     },
+     "rater_G": {
+      "hardnessLevel": 9,
+      "category": "EKR"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "EKR"
+     },
+     "rater_I": {
+      "hardnessLevel": 7,
+      "category": "TR"
+     },
+     "rater_J": {
+      "hardnessLevel": 1,
+      "category": "TR"
+     }
+    }
+   },
+   {
+    "id": "vidQry_32",
+    "query": "Highlight the goals that occur during the added time at the end of both the first and second halves of the game.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 4,
+      "category": "EKR"
+     },
+     "rater_B": {
+      "hardnessLevel": 3,
+      "category": "EKR"
+     },
+     "rater_C": {
+      "hardnessLevel": 4,
+      "category": "EKR"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "EKR"
+     },
+     "rater_E": {
+      "hardnessLevel": 2,
+      "category": "EKR"
+     },
+     "rater_F": {
+      "hardnessLevel": 2,
+      "category": "EKR"
+     },
+     "rater_G": {
+      "hardnessLevel": 6,
+      "category": "EKR"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "EKR"
+     },
+     "rater_I": {
+      "hardnessLevel": 8,
+      "category": "TR"
+     },
+     "rater_J": {
+      "hardnessLevel": 1,
+      "category": "TR"
+     }
+    }
+   }
+  ]
+ },
+ "OnoNITE-CLc": {
+  "n_frames": 6309,
+  "fps": 29.970025224414954,
+  "queries": [
+   {
+    "id": "vidQry_33",
+    "query": "Highlight scenes where the shuttle is upside-down.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 2,
+      "category": "DV"
+     },
+     "rater_B": {
+      "hardnessLevel": 9,
+      "category": "DV"
+     },
+     "rater_C": {
+      "hardnessLevel": 3,
+      "category": "DV"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "DV"
+     },
+     "rater_E": {
+      "hardnessLevel": 1,
+      "category": "DV"
+     },
+     "rater_F": {
+      "hardnessLevel": 1,
+      "category": "DV"
+     },
+     "rater_G": {
+      "hardnessLevel": 9,
+      "category": "DV"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "DV"
+     },
+     "rater_I": {
+      "hardnessLevel": 5,
+      "category": "DV"
+     },
+     "rater_J": {
+      "hardnessLevel": 2,
+      "category": "DV"
+     }
+    }
+   },
+   {
+    "id": "vidQry_34",
+    "query": "Highlight scenes where only the shuttle's main engines are firing (visiable fire is seen).",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 2,
+      "category": "DV"
+     },
+     "rater_B": {
+      "hardnessLevel": null,
+      "category": null
+     },
+     "rater_C": {
+      "hardnessLevel": 3,
+      "category": "1"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": null
+     },
+     "rater_E": {
+      "hardnessLevel": 1,
+      "category": "DV"
+     },
+     "rater_F": {
+      "hardnessLevel": 1,
+      "category": "DV"
+     },
+     "rater_G": {
+      "hardnessLevel": 4,
+      "category": "DV"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": null
+     },
+     "rater_I": {
+      "hardnessLevel": 6,
+      "category": "DV"
+     },
+     "rater_J": {
+      "hardnessLevel": 2,
+      "category": "DV"
+     }
+    }
+   }
+  ]
+ },
+ "c7n8G4wK2Ss": {
+  "n_frames": 1811,
+  "fps": 29.896,
+  "queries": [
+   {
+    "id": "vidQry_35",
+    "query": "Focus on the scene showcasing the position where the athlete scored the most successful shots out of the all postions.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 3,
+      "category": "TR"
+     },
+     "rater_B": {
+      "hardnessLevel": null,
+      "category": "TR"
+     },
+     "rater_C": {
+      "hardnessLevel": 4,
+      "category": "TR"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "TR"
+     },
+     "rater_E": {
+      "hardnessLevel": 2,
+      "category": "TR"
+     },
+     "rater_F": {
+      "hardnessLevel": 2,
+      "category": "TR"
+     },
+     "rater_G": {
+      "hardnessLevel": 6,
+      "category": "TR"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "TR"
+     },
+     "rater_I": {
+      "hardnessLevel": 9,
+      "category": "TR"
+     },
+     "rater_J": {
+      "hardnessLevel": 1,
+      "category": "TR"
+     }
+    }
+   },
+   {
+    "id": "vidQry_36",
+    "query": "Highlight the position shots which has the second most failed shots.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 3,
+      "category": "TR"
+     },
+     "rater_B": {
+      "hardnessLevel": 8,
+      "category": "TR"
+     },
+     "rater_C": {
+      "hardnessLevel": 4,
+      "category": "TR"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "TR"
+     },
+     "rater_E": {
+      "hardnessLevel": 4,
+      "category": "TR"
+     },
+     "rater_F": {
+      "hardnessLevel": 4,
+      "category": "TR"
+     },
+     "rater_G": {
+      "hardnessLevel": 6,
+      "category": "TR"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "TR"
+     },
+     "rater_I": {
+      "hardnessLevel": 9,
+      "category": "TR"
+     },
+     "rater_J": {
+      "hardnessLevel": 3,
+      "category": "TR"
+     }
+    }
+   },
+   {
+    "id": "vidQry_37",
+    "query": "Highlight the first position out of those positions which have equal successful shots.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 3,
+      "category": "TR"
+     },
+     "rater_B": {
+      "hardnessLevel": 8,
+      "category": "TR"
+     },
+     "rater_C": {
+      "hardnessLevel": 6,
+      "category": "TR"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "TR"
+     },
+     "rater_E": {
+      "hardnessLevel": 3,
+      "category": "TR"
+     },
+     "rater_F": {
+      "hardnessLevel": 3,
+      "category": "TR"
+     },
+     "rater_G": {
+      "hardnessLevel": 6,
+      "category": "TR"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "TR"
+     },
+     "rater_I": {
+      "hardnessLevel": 9,
+      "category": "TR"
+     },
+     "rater_J": {
+      "hardnessLevel": 2,
+      "category": "TR"
+     }
+    }
+   }
+  ]
+ },
+ "WRcCPAgmqnI": {
+  "n_frames": 4986,
+  "fps": 23.976023976023978,
+  "queries": [
+   {
+    "id": "vidQry_38",
+    "query": "Highlight the pre-shower steps.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 2,
+      "category": "TR"
+     },
+     "rater_B": {
+      "hardnessLevel": 2,
+      "category": "TR"
+     },
+     "rater_C": {
+      "hardnessLevel": 1,
+      "category": "DV"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "TR"
+     },
+     "rater_E": {
+      "hardnessLevel": 1,
+      "category": "TR"
+     },
+     "rater_F": {
+      "hardnessLevel": 1,
+      "category": "TR"
+     },
+     "rater_G": {
+      "hardnessLevel": 3,
+      "category": "DV"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "TR"
+     },
+     "rater_I": {
+      "hardnessLevel": 6,
+      "category": "TR"
+     },
+     "rater_J": {
+      "hardnessLevel": 2,
+      "category": "TR"
+     }
+    }
+   }
+  ]
+ },
+ "aFYdT6I58O4&t=89s": {
+  "n_frames": 6957,
+  "fps": 23.976023976023978,
+  "queries": [
+   {
+    "id": "vidQry_39",
+    "query": "Highlight scenes where the instructor provides safety tips for paddle boarding.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 4,
+      "category": "DV"
+     },
+     "rater_B": {
+      "hardnessLevel": 3,
+      "category": "DV"
+     },
+     "rater_C": {
+      "hardnessLevel": 6,
+      "category": "DV"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "DV"
+     },
+     "rater_E": {
+      "hardnessLevel": 1,
+      "category": "DV"
+     },
+     "rater_F": {
+      "hardnessLevel": 1,
+      "category": "DV"
+     },
+     "rater_G": {
+      "hardnessLevel": 6,
+      "category": "DV"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "DV"
+     },
+     "rater_I": {
+      "hardnessLevel": 7,
+      "category": "DV"
+     },
+     "rater_J": {
+      "hardnessLevel": 4,
+      "category": "DV"
+     }
+    }
+   },
+   {
+    "id": "vidQry_40",
+    "query": "Highlight scenes demonstrating mistakes or what not to do while paddle boarding.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 3,
+      "category": "DV"
+     },
+     "rater_B": {
+      "hardnessLevel": 2,
+      "category": "DV"
+     },
+     "rater_C": {
+      "hardnessLevel": 1,
+      "category": "DV"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "DV"
+     },
+     "rater_E": {
+      "hardnessLevel": 1,
+      "category": "DV"
+     },
+     "rater_F": {
+      "hardnessLevel": 1,
+      "category": "DV"
+     },
+     "rater_G": {
+      "hardnessLevel": 6,
+      "category": "DV"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "DV"
+     },
+     "rater_I": {
+      "hardnessLevel": 7,
+      "category": "DV"
+     },
+     "rater_J": {
+      "hardnessLevel": 1,
+      "category": "DV"
+     }
+    }
+   }
+  ]
+ },
+ "lUmJizEjhcU": {
+  "n_frames": 7842,
+  "fps": 23.976023976023978,
+  "queries": [
+   {
+    "id": "vidQry_41",
+    "query": "Highlight drinks that do not include milk or milk based drinks during the preparation process. Only include drinks with milk or milk based drinks if whipped cream is added during the preparation process.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 5,
+      "category": "TR"
+     },
+     "rater_B": {
+      "hardnessLevel": 6,
+      "category": "EKR"
+     },
+     "rater_C": {
+      "hardnessLevel": 1,
+      "category": "EKR"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "EKR"
+     },
+     "rater_E": {
+      "hardnessLevel": 3,
+      "category": "EKR"
+     },
+     "rater_F": {
+      "hardnessLevel": 1,
+      "category": "TR"
+     },
+     "rater_G": {
+      "hardnessLevel": 9,
+      "category": "EKR"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "EKR"
+     },
+     "rater_I": {
+      "hardnessLevel": 9,
+      "category": "TR"
+     },
+     "rater_J": {
+      "hardnessLevel": 3,
+      "category": "DV"
+     }
+    }
+   },
+   {
+    "id": "vidQry_42",
+    "query": "Highlight drinks with semi-iced or slushy consistency or texture, do not include fully liquid drinks.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 3,
+      "category": "HLS"
+     },
+     "rater_B": {
+      "hardnessLevel": 8,
+      "category": "TR"
+     },
+     "rater_C": {
+      "hardnessLevel": 1,
+      "category": "TR"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "TR"
+     },
+     "rater_E": {
+      "hardnessLevel": 6,
+      "category": "TR"
+     },
+     "rater_F": {
+      "hardnessLevel": 1,
+      "category": "TR"
+     },
+     "rater_G": {
+      "hardnessLevel": 4,
+      "category": "DV"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "TR"
+     },
+     "rater_I": {
+      "hardnessLevel": 7,
+      "category": "HLS"
+     },
+     "rater_J": {
+      "hardnessLevel": 2,
+      "category": "DV"
+     }
+    }
+   }
+  ]
+ },
+ "auRXi7yKXrA": {
+  "n_frames": 3288,
+  "fps": 49.99631737131589,
+  "queries": [
+   {
+    "id": "vidQry_43",
+    "query": "After the third overtake, highlight each overtake that occurs within 3 second after the car exits a tunnel. Include the segment inside the tunnel leading up to each of these overtakes.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 2,
+      "category": "TR"
+     },
+     "rater_B": {
+      "hardnessLevel": 7,
+      "category": "TR"
+     },
+     "rater_C": {
+      "hardnessLevel": 2,
+      "category": "TR"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "TR"
+     },
+     "rater_E": {
+      "hardnessLevel": 6,
+      "category": "TR"
+     },
+     "rater_F": {
+      "hardnessLevel": 6,
+      "category": "TR"
+     },
+     "rater_G": {
+      "hardnessLevel": 7,
+      "category": "TR"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "TR"
+     },
+     "rater_I": {
+      "hardnessLevel": 9,
+      "category": "TR"
+     },
+     "rater_J": {
+      "hardnessLevel": 3,
+      "category": "TR"
+     }
+    }
+   }
+  ]
+ },
+ "kNlhcLYcr2I": {
+  "n_frames": 9979,
+  "fps": 29.969405918619803,
+  "queries": [
+   {
+    "id": "vidQry_44",
+    "query": "Highlight scenes demonstrating the physical durability and impact resistance of the vehicle.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 2,
+      "category": "DV"
+     },
+     "rater_B": {
+      "hardnessLevel": 6,
+      "category": "DV"
+     },
+     "rater_C": {
+      "hardnessLevel": 1,
+      "category": "DV"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "DV"
+     },
+     "rater_E": {
+      "hardnessLevel": 2,
+      "category": "DV"
+     },
+     "rater_F": {
+      "hardnessLevel": 2,
+      "category": "DV"
+     },
+     "rater_G": {
+      "hardnessLevel": 7,
+      "category": "EKR"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "DV"
+     },
+     "rater_I": {
+      "hardnessLevel": 8,
+      "category": "HLS"
+     },
+     "rater_J": {
+      "hardnessLevel": 1,
+      "category": "DV"
+     }
+    }
+   }
+  ]
+ },
+ "kfwE65kJLdI": {
+  "n_frames": 3690,
+  "fps": 29.94568388557016,
+  "queries": [
+   {
+    "id": "vidQry_45",
+    "query": "Highlight segments covering two consecutive turns in opposite directions (left → right or right → left). Do not highlight if the car travels straight for more than 5 seconds between the turns. Include the turns themselves in the highlighted segment.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 7,
+      "category": "TR"
+     },
+     "rater_B": {
+      "hardnessLevel": 7,
+      "category": "TR"
+     },
+     "rater_C": {
+      "hardnessLevel": 6,
+      "category": "TR"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "TR"
+     },
+     "rater_E": {
+      "hardnessLevel": 5,
+      "category": "TR"
+     },
+     "rater_F": {
+      "hardnessLevel": 5,
+      "category": "TR"
+     },
+     "rater_G": {
+      "hardnessLevel": 9,
+      "category": "TR"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "TR"
+     },
+     "rater_I": {
+      "hardnessLevel": 10,
+      "category": "TR"
+     },
+     "rater_J": {
+      "hardnessLevel": 7,
+      "category": "TR"
+     }
+    }
+   },
+   {
+    "id": "vidQry_46",
+    "query": "Highlight every moment where the wheel rotates of at least 90 degrees.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 3,
+      "category": "DV"
+     },
+     "rater_B": {
+      "hardnessLevel": 8,
+      "category": "TR"
+     },
+     "rater_C": {
+      "hardnessLevel": 2,
+      "category": "DV"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "DV"
+     },
+     "rater_E": {
+      "hardnessLevel": 2,
+      "category": "DV"
+     },
+     "rater_F": {
+      "hardnessLevel": 2,
+      "category": "DV"
+     },
+     "rater_G": {
+      "hardnessLevel": 5,
+      "category": "DV"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "DV"
+     },
+     "rater_I": {
+      "hardnessLevel": 8,
+      "category": "TR"
+     },
+     "rater_J": {
+      "hardnessLevel": 5,
+      "category": "DV"
+     }
+    }
+   }
+  ]
+ },
+ "m0HrgzoNDEg": {
+  "n_frames": 2864,
+  "fps": 25.0,
+  "queries": [
+   {
+    "id": "vidQry_47",
+    "query": "Highlight the scene of the second most resilient materail under pressure.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 2,
+      "category": "TR"
+     },
+     "rater_B": {
+      "hardnessLevel": null,
+      "category": "TR"
+     },
+     "rater_C": {
+      "hardnessLevel": 8,
+      "category": "TR"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "TR"
+     },
+     "rater_E": {
+      "hardnessLevel": 4,
+      "category": "TR"
+     },
+     "rater_F": {
+      "hardnessLevel": 4,
+      "category": "TR"
+     },
+     "rater_G": {
+      "hardnessLevel": 5,
+      "category": "TR"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "TR"
+     },
+     "rater_I": {
+      "hardnessLevel": 8,
+      "category": "TR"
+     },
+     "rater_J": {
+      "hardnessLevel": 3,
+      "category": "TR"
+     }
+    }
+   }
+  ]
+ },
+ "ukxZOwS4Obo": {
+  "n_frames": 7964,
+  "fps": 24.0,
+  "queries": [
+   {
+    "id": "vidQry_48",
+    "query": "Highlight scenes where the protagonist expresses sadness, grief, or regret.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 4,
+      "category": "HLS"
+     },
+     "rater_B": {
+      "hardnessLevel": 5,
+      "category": "HLS"
+     },
+     "rater_C": {
+      "hardnessLevel": 6,
+      "category": "HLS"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "HLS"
+     },
+     "rater_E": {
+      "hardnessLevel": 6,
+      "category": "HLS"
+     },
+     "rater_F": {
+      "hardnessLevel": 5,
+      "category": "HLS"
+     },
+     "rater_G": {
+      "hardnessLevel": 6,
+      "category": "HLS"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "HLS"
+     },
+     "rater_I": {
+      "hardnessLevel": 7,
+      "category": "HLS"
+     },
+     "rater_J": {
+      "hardnessLevel": 1,
+      "category": "HLS"
+     }
+    }
+   }
+  ]
+ },
+ "uua-9WFghbc": {
+  "n_frames": 4546,
+  "fps": 25.0,
+  "queries": [
+   {
+    "id": "vidQry_49",
+    "query": "Focus on magic tricks, excluding any card-based tricks.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 2,
+      "category": "DV"
+     },
+     "rater_B": {
+      "hardnessLevel": 4,
+      "category": "TR"
+     },
+     "rater_C": {
+      "hardnessLevel": 1,
+      "category": "DV"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "DV"
+     },
+     "rater_E": {
+      "hardnessLevel": 4,
+      "category": "DV"
+     },
+     "rater_F": {
+      "hardnessLevel": 4,
+      "category": "DV"
+     },
+     "rater_G": {
+      "hardnessLevel": 5,
+      "category": "DV"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "DV"
+     },
+     "rater_I": {
+      "hardnessLevel": 4,
+      "category": "DV"
+     },
+     "rater_J": {
+      "hardnessLevel": 4,
+      "category": "EKR"
+     }
+    }
+   },
+   {
+    "id": "vidQry_50",
+    "query": "Highlight the scene that answers: Which trick leads to the best judges and audience reaction?",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 4,
+      "category": "TR"
+     },
+     "rater_B": {
+      "hardnessLevel": 6,
+      "category": "HLS"
+     },
+     "rater_C": {
+      "hardnessLevel": 8,
+      "category": "TR"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "TR"
+     },
+     "rater_E": {
+      "hardnessLevel": 7,
+      "category": "TR"
+     },
+     "rater_F": {
+      "hardnessLevel": 7,
+      "category": "TR"
+     },
+     "rater_G": {
+      "hardnessLevel": 6,
+      "category": "TR"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "TR"
+     },
+     "rater_I": {
+      "hardnessLevel": 9,
+      "category": "TR"
+     },
+     "rater_J": {
+      "hardnessLevel": 6,
+      "category": "HLS"
+     }
+    }
+   }
+  ]
+ },
+ "v41-SNTCCOw": {
+  "n_frames": 7850,
+  "fps": 23.976023976023978,
+  "queries": [
+   {
+    "id": "vidQry_51",
+    "query": "Focus on Halal-friendly recipes containing at least two types of vegetables.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 7,
+      "category": "EKR"
+     },
+     "rater_B": {
+      "hardnessLevel": 4,
+      "category": "EKR"
+     },
+     "rater_C": {
+      "hardnessLevel": 3,
+      "category": "EKR"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "EKR"
+     },
+     "rater_E": {
+      "hardnessLevel": 6,
+      "category": "EKR"
+     },
+     "rater_F": {
+      "hardnessLevel": 7,
+      "category": "EKR"
+     },
+     "rater_G": {
+      "hardnessLevel": 9,
+      "category": "EKR"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "EKR"
+     },
+     "rater_I": {
+      "hardnessLevel": 8,
+      "category": "EKR"
+     },
+     "rater_J": {
+      "hardnessLevel": 7,
+      "category": "EKR"
+     }
+    }
+   },
+   {
+    "id": "vidQry_52",
+    "query": "Focus on recipes containing seafood, excluding those with tomatoes due to allergy.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 3,
+      "category": "DV"
+     },
+     "rater_B": {
+      "hardnessLevel": 3,
+      "category": "TR"
+     },
+     "rater_C": {
+      "hardnessLevel": 3,
+      "category": "TR"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "TR"
+     },
+     "rater_E": {
+      "hardnessLevel": 1,
+      "category": "TR"
+     },
+     "rater_F": {
+      "hardnessLevel": 1,
+      "category": "TR"
+     },
+     "rater_G": {
+      "hardnessLevel": 5,
+      "category": "DV"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "TR"
+     },
+     "rater_I": {
+      "hardnessLevel": 7,
+      "category": "EKR"
+     },
+     "rater_J": {
+      "hardnessLevel": 1,
+      "category": "DV"
+     }
+    }
+   }
+  ]
+ },
+ "vUAS62dVLwY": {
+  "n_frames": 4483,
+  "fps": 23.974106040275036,
+  "queries": [
+   {
+    "id": "vidQry_53",
+    "query": "Highlight the essential areas of a house that are typically present in every home.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 4,
+      "category": "EKR"
+     },
+     "rater_B": {
+      "hardnessLevel": 3,
+      "category": "EKR"
+     },
+     "rater_C": {
+      "hardnessLevel": 8,
+      "category": "EKR"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "EKR"
+     },
+     "rater_E": {
+      "hardnessLevel": 3,
+      "category": "EKR"
+     },
+     "rater_F": {
+      "hardnessLevel": 6,
+      "category": "EKR"
+     },
+     "rater_G": {
+      "hardnessLevel": 1,
+      "category": "DV"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "EKR"
+     },
+     "rater_I": {
+      "hardnessLevel": 7,
+      "category": "EKR"
+     },
+     "rater_J": {
+      "hardnessLevel": 7,
+      "category": "EKR"
+     }
+    }
+   },
+   {
+    "id": "vidQry_54",
+    "query": "Highlight segments that show features, details, or areas that make this house unique or distinguish it from typical houses.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 6,
+      "category": "HLS"
+     },
+     "rater_B": {
+      "hardnessLevel": 3,
+      "category": "EKR"
+     },
+     "rater_C": {
+      "hardnessLevel": 8,
+      "category": "EKR"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "EKR"
+     },
+     "rater_E": {
+      "hardnessLevel": 2,
+      "category": "EKR"
+     },
+     "rater_F": {
+      "hardnessLevel": 2,
+      "category": "EKR"
+     },
+     "rater_G": {
+      "hardnessLevel": 7,
+      "category": "DV"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "EKR"
+     },
+     "rater_I": {
+      "hardnessLevel": 8,
+      "category": "HLS"
+     },
+     "rater_J": {
+      "hardnessLevel": 5,
+      "category": "EKR"
+     }
+    }
+   }
+  ]
+ },
+ "nf1F3Pewgn0": {
+  "n_frames": 5284,
+  "fps": 24.99817046532274,
+  "queries": [
+   {
+    "id": "vidQry_55",
+    "query": "Highlight phiscal clashes between protesters, police, and opposing protesters, including destructive actions and escalating crowd behavior.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 1,
+      "category": "DV"
+     },
+     "rater_B": {
+      "hardnessLevel": null,
+      "category": "DV"
+     },
+     "rater_C": {
+      "hardnessLevel": 6,
+      "category": "DV"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "DV"
+     },
+     "rater_E": {
+      "hardnessLevel": 2,
+      "category": "DV"
+     },
+     "rater_F": {
+      "hardnessLevel": 2,
+      "category": "DV"
+     },
+     "rater_G": {
+      "hardnessLevel": 6,
+      "category": "DV"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "DV"
+     },
+     "rater_I": {
+      "hardnessLevel": 8,
+      "category": "DV"
+     },
+     "rater_J": {
+      "hardnessLevel": 4,
+      "category": "DV"
+     }
+    }
+   }
+  ]
+ },
+ "yXfeL1BOuSc": {
+  "n_frames": 4591,
+  "fps": 24.997947494134937,
+  "queries": [
+   {
+    "id": "vidQry_56",
+    "query": "Focus on moments in which the rescuers demonstrates safety actions of the victim prior to extraction.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 2,
+      "category": "DV"
+     },
+     "rater_B": {
+      "hardnessLevel": 5,
+      "category": "TR"
+     },
+     "rater_C": {
+      "hardnessLevel": 3,
+      "category": "TR"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "TR"
+     },
+     "rater_E": {
+      "hardnessLevel": 2,
+      "category": "TR"
+     },
+     "rater_F": {
+      "hardnessLevel": 2,
+      "category": "TR"
+     },
+     "rater_G": {
+      "hardnessLevel": 4,
+      "category": "DV"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "TR"
+     },
+     "rater_I": {
+      "hardnessLevel": 9,
+      "category": "TR"
+     },
+     "rater_J": {
+      "hardnessLevel": 3,
+      "category": "EKR"
+     }
+    }
+   }
+  ]
+ },
+ "pmwGdmzI-h0": {
+  "n_frames": 9341,
+  "fps": 29.997967766943848,
+  "queries": [
+   {
+    "id": "vidQry_57",
+    "query": "Highlight segments showcasing activities other than eating or buying food from food trucks or stands.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 1,
+      "category": "DV"
+     },
+     "rater_B": {
+      "hardnessLevel": 5,
+      "category": "DV"
+     },
+     "rater_C": {
+      "hardnessLevel": 8,
+      "category": "DV"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "DV"
+     },
+     "rater_E": {
+      "hardnessLevel": 3,
+      "category": "DV"
+     },
+     "rater_F": {
+      "hardnessLevel": 4,
+      "category": "DV"
+     },
+     "rater_G": {
+      "hardnessLevel": 5,
+      "category": "DV"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "DV"
+     },
+     "rater_I": {
+      "hardnessLevel": 7,
+      "category": "HLS"
+     },
+     "rater_J": {
+      "hardnessLevel": 3,
+      "category": "DV"
+     }
+    }
+   }
+  ]
+ },
+ "s2-QWIQlFao": {
+  "n_frames": 3436,
+  "fps": 25.0,
+  "queries": [
+   {
+    "id": "vidQry_58",
+    "query": "Show me the scenes that demonstrate the out-of- the-ordinary dining experience.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": null,
+      "category": "HLS"
+     },
+     "rater_B": {
+      "hardnessLevel": null,
+      "category": "EKR"
+     },
+     "rater_C": {
+      "hardnessLevel": null,
+      "category": "HLS"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "DV"
+     },
+     "rater_E": {
+      "hardnessLevel": null,
+      "category": "HLS"
+     },
+     "rater_F": {
+      "hardnessLevel": null,
+      "category": "HLS"
+     },
+     "rater_G": {
+      "hardnessLevel": null,
+      "category": "HLS"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "HLS"
+     },
+     "rater_I": {
+      "hardnessLevel": null,
+      "category": "DV"
+     },
+     "rater_J": {
+      "hardnessLevel": null,
+      "category": "EKR"
+     }
+    }
+   }
+  ]
+ },
+ "wvDENCN4i3c": {
+  "n_frames": 9718,
+  "fps": 29.96880382594122,
+  "queries": [
+   {
+    "id": "vidQry_59",
+    "query": "Focus on scenes where people show clear emotional reactions.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 1,
+      "category": "HLS"
+     },
+     "rater_B": {
+      "hardnessLevel": 4,
+      "category": "HLS"
+     },
+     "rater_C": {
+      "hardnessLevel": 7,
+      "category": "HLS"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "HLS"
+     },
+     "rater_E": {
+      "hardnessLevel": 6,
+      "category": "HLS"
+     },
+     "rater_F": {
+      "hardnessLevel": 5,
+      "category": "HLS"
+     },
+     "rater_G": {
+      "hardnessLevel": 6,
+      "category": "DV"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "HLS"
+     },
+     "rater_I": {
+      "hardnessLevel": 6,
+      "category": "HLS"
+     },
+     "rater_J": {
+      "hardnessLevel": 1,
+      "category": "HLS"
+     }
+    }
+   }
+  ]
+ },
+ "GIVerZ9mUpU": {
+  "n_frames": 6689,
+  "fps": 29.97002997002997,
+  "queries": [
+   {
+    "id": "vidQry_60",
+    "query": "Filter any scenes that involve violence.",
+    "annotators": {
+     "rater_A": {
+      "hardnessLevel": 2,
+      "category": "DV"
+     },
+     "rater_B": {
+      "hardnessLevel": 2,
+      "category": "DV"
+     },
+     "rater_C": {
+      "hardnessLevel": 8,
+      "category": "DV"
+     },
+     "rater_D": {
+      "hardnessLevel": null,
+      "category": "DV"
+     },
+     "rater_E": {
+      "hardnessLevel": 6,
+      "category": "TR"
+     },
+     "rater_F": {
+      "hardnessLevel": 6,
+      "category": "TR"
+     },
+     "rater_G": {
+      "hardnessLevel": 9,
+      "category": "EKR"
+     },
+     "rater_H": {
+      "hardnessLevel": null,
+      "category": "DV"
+     },
+     "rater_I": {
+      "hardnessLevel": 5,
+      "category": "DV"
+     },
+     "rater_J": {
+      "hardnessLevel": 2,
+      "category": "HLS"
+     }
+    }
+   }
+  ]
+ }
+}

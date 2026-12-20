@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use SumReason, please cite the paper."
+title: "SumReason: A Benchmark for Reasoning-Driven Query-Conditioned and Standard Video Summarization"
+type: dataset
+# TODO(authors): fill in the author list, repository URL, DOI (e.g. from Zenodo) and the final proceedings reference.
+authors:
+  - name: "The SumReason authors"
+license: CC-BY-4.0
+preferred-citation:
+  type: conference-paper
+  title: "SumReason: A Benchmark for Reasoning-Driven Query-Conditioned and Standard Video Summarization"
+  authors:
+    - name: "The SumReason authors"
+  collection-title: "International Conference on Learning Representations (ICLR)"
+  year: 2027

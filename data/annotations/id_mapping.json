@@ -1,0 +1,1282 @@
+{
+ "description": "The full annotation file (aggregated_annotations_final.json.gz) numbers queries and standard videos differently from the h5 files, the splits and queries.csv, and stores the annotators in a different order.  For every h5 key this file gives the matching id in the annotation file and, for each of the 10 rows of the h5 (gtscore / user_summary), the annotator number (annotator1..10) of the annotation file.  The match was found from the data itself: the h5 gtscore rows equal the annotation scores read at the sampled frames (picks) for exactly this annotator order, for all 60 + 25 keys.",
+ "query_focused": {
+  "vidQry_1": {
+   "annotation_id": "vidQry_10",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_2": {
+   "annotation_id": "vidQry_9",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_3": {
+   "annotation_id": "vidQry_1",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_4": {
+   "annotation_id": "vidQry_2",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_5": {
+   "annotation_id": "vidQry_58",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_6": {
+   "annotation_id": "vidQry_59",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_7": {
+   "annotation_id": "vidQry_60",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_8": {
+   "annotation_id": "vidQry_12",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_9": {
+   "annotation_id": "vidQry_13",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_10": {
+   "annotation_id": "vidQry_7",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_11": {
+   "annotation_id": "vidQry_8",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_12": {
+   "annotation_id": "vidQry_16",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_13": {
+   "annotation_id": "vidQry_17",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_14": {
+   "annotation_id": "vidQry_18",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_15": {
+   "annotation_id": "vidQry_11",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_16": {
+   "annotation_id": "vidQry_57",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_17": {
+   "annotation_id": "vidQry_3",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_18": {
+   "annotation_id": "vidQry_4",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_19": {
+   "annotation_id": "vidQry_5",
+   "annotator_order": [
+    2,
+    9,
+    5,
+    7,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_20": {
+   "annotation_id": "vidQry_6",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_21": {
+   "annotation_id": "vidQry_15",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_22": {
+   "annotation_id": "vidQry_29",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_23": {
+   "annotation_id": "vidQry_19",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_24": {
+   "annotation_id": "vidQry_20",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_25": {
+   "annotation_id": "vidQry_21",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_26": {
+   "annotation_id": "vidQry_22",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_27": {
+   "annotation_id": "vidQry_23",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_28": {
+   "annotation_id": "vidQry_24",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_29": {
+   "annotation_id": "vidQry_14",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_30": {
+   "annotation_id": "vidQry_30",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_31": {
+   "annotation_id": "vidQry_31",
+   "annotator_order": [
+    3,
+    9,
+    7,
+    2,
+    1,
+    5,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_32": {
+   "annotation_id": "vidQry_32",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_33": {
+   "annotation_id": "vidQry_38",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_34": {
+   "annotation_id": "vidQry_39",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_35": {
+   "annotation_id": "vidQry_43",
+   "annotator_order": [
+    5,
+    3,
+    7,
+    2,
+    1,
+    8,
+    4,
+    6,
+    9,
+    10
+   ]
+  },
+  "vidQry_36": {
+   "annotation_id": "vidQry_44",
+   "annotator_order": [
+    3,
+    8,
+    7,
+    2,
+    1,
+    5,
+    4,
+    6,
+    9,
+    10
+   ]
+  },
+  "vidQry_37": {
+   "annotation_id": "vidQry_45",
+   "annotator_order": [
+    5,
+    8,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    9,
+    10
+   ]
+  },
+  "vidQry_38": {
+   "annotation_id": "vidQry_26",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_39": {
+   "annotation_id": "vidQry_27",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_40": {
+   "annotation_id": "vidQry_28",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_41": {
+   "annotation_id": "vidQry_36",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_42": {
+   "annotation_id": "vidQry_37",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_43": {
+   "annotation_id": "vidQry_41",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_44": {
+   "annotation_id": "vidQry_33",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_45": {
+   "annotation_id": "vidQry_34",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_46": {
+   "annotation_id": "vidQry_35",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_47": {
+   "annotation_id": "vidQry_40",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_48": {
+   "annotation_id": "vidQry_56",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_49": {
+   "annotation_id": "vidQry_46",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_50": {
+   "annotation_id": "vidQry_47",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_51": {
+   "annotation_id": "vidQry_48",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_52": {
+   "annotation_id": "vidQry_49",
+   "annotator_order": [
+    3,
+    9,
+    7,
+    2,
+    1,
+    5,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_53": {
+   "annotation_id": "vidQry_50",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_54": {
+   "annotation_id": "vidQry_51",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_55": {
+   "annotation_id": "vidQry_54",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_56": {
+   "annotation_id": "vidQry_53",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_57": {
+   "annotation_id": "vidQry_55",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_58": {
+   "annotation_id": "vidQry_42",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_59": {
+   "annotation_id": "vidQry_52",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "vidQry_60": {
+   "annotation_id": "vidQry_25",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  }
+ },
+ "standard": {
+  "video_1": {
+   "annotation_id": "video_6",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "video_2": {
+   "annotation_id": "video_5",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "video_3": {
+   "annotation_id": "video_1",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "video_4": {
+   "annotation_id": "video_37",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "video_6": {
+   "annotation_id": "video_4",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "video_8": {
+   "annotation_id": "video_12",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "video_9": {
+   "annotation_id": "video_7",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "video_10": {
+   "annotation_id": "video_36",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "video_12": {
+   "annotation_id": "video_3",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "video_13": {
+   "annotation_id": "video_10",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "video_14": {
+   "annotation_id": "video_18",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "video_16": {
+   "annotation_id": "video_14",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "video_18": {
+   "annotation_id": "video_15",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "video_19": {
+   "annotation_id": "video_19",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "video_20": {
+   "annotation_id": "video_23",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "video_22": {
+   "annotation_id": "video_16",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "video_23": {
+   "annotation_id": "video_17",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "video_26": {
+   "annotation_id": "video_20",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "video_29": {
+   "annotation_id": "video_35",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "video_30": {
+   "annotation_id": "video_28",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "video_33": {
+   "annotation_id": "video_33",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "video_34": {
+   "annotation_id": "video_32",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "video_35": {
+   "annotation_id": "video_34",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "video_36": {
+   "annotation_id": "video_26",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "video_37": {
+   "annotation_id": "video_31",
+   "annotator_order": [
+    5,
+    9,
+    7,
+    2,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10
+   ]
+  }
+ }
+}

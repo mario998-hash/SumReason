@@ -1,0 +1,7 @@
+-r requirements.txt
+pillow
+torch
+transformers>=4.57
+qwen-vl-utils
+google-genai
+openai

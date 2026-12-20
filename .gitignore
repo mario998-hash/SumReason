@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.egg-info/
+# videos are never committed
+data/video/raw/
+data/video/videos/
+*.mp4
+*.mkv
+*.webm
+# local scratch
+.env
+tmp/

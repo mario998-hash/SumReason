@@ -1,27 +1,25 @@
-**SumReason: A Benchmark for Reasoning-Driven Query-Conditioned and Standard Video Summarization**
-
 [![arXiv](https://img.shields.io/badge/arXiv-Paper-B31B1B?logo=arxiv&logoColor=white)](https://arxiv.org/abs/XXXX.XXXXX)
 [![DOI](https://img.shields.io/badge/DOI-Paper-blue)](https://doi.org/YOUR_DOI)
 [![ICLR 2027](https://img.shields.io/badge/ICLR_2027-Accepted-success)](https://iclr.cc/Conferences/2027)
 [![GOATS Lab](https://img.shields.io/badge/GOATS-Lab-008080)](https://cis.haifa.ac.il/staff/alaa-maalouf/)
 
+**SumReason: A Benchmark for Reasoning-Driven Query-Conditioned and Standard Video Summarization**
 <p align="center">
-  <img src="assets/sumreason_overview.png"
-       alt="SumReason Overview"
+  <img src="overview.jpg"
        width="850">
 </p>
 
-##Overview
+## Overview
 Video summarization benchmarks have largely evolved along two disconnected tracks: standard summarization datasets that assume a single notion of importance, and query/text-conditioned datasets whose queries often reduce to simple object or concept retrieval/matching. As a result, current benchmarks do not adequately test whether models can adapt summaries to user intent or perform the temporal, semantic, and knowledge-based reasoning required in realistic settings. We introduce SumReason, a unified benchmark for both standard and query-conditioned video summarization that explicitly targets this gap of reasoning-intensive video understanding. The dataset contains 37 videos, 60 video-query pairs, and 25 query-independent annotation sets, with 850 total annotations from 10 annotators. Its query hierarchy spans Direct Visual, Temporal Reasoning, High-Level Semantic Understanding, and External Knowledge Reasoning, and is designed to shift focus toward both salient and secondary events. SumReason combines strong annotation reliability with increased task difficulty: it achieves higher inter-annotator agreement than legacy benchmarks in the standard setting, while query-conditioned summaries overlap with standard summaries by only 30--40\% on average, confirming substantial query-induced semantic shifts. Across extensive evaluations of $>15$ video summarization methods and frontier open- and closed-source MLLMs, current systems exhibit substantial limitations on SumReason: standard summarization methods show markedly smaller gains than on established datasets, while MLLMs reveal a persistent reasoning gap in the query-conditioned setting. We position SumReason as a benchmark for studying intent-aware summarization moving beyond surface-level visual matching.
 
-This repository contains the annotations, the video features, the evaluation code, the reference baselines
-(PoR, PoH, zero-shot multimodal LLMs), the stored outputs behind the reported numbers, and **scripts that
-re-create the benchmark videos from their public sources** (the videos themselves are not redistributed).
 
 > If you use SumReason, please cite the paper (see [Citation](#citation)).  Annotations and features are released under
 > CC BY 4.0, which requires attribution; the code is MIT licensed.
 
 ## Contents
+This repository contains the annotations, the video features, the evaluation code, the reference baselines
+(PoR, PoH, zero-shot multimodal LLMs), the stored outputs behind the reported numbers, and **scripts that
+re-create the benchmark videos from their public sources** (the videos themselves are not redistributed).
 
 ```
 data/

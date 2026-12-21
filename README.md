@@ -37,7 +37,8 @@ scripts/
   video_prep/    download, mute, cut, verify the videos          scripts/reproduce_tables.py
 results/         stored outputs: baselines, zero-shot MLLM scene scores, recomputed summary tables
 tests/           unit and end-to-end tests
-DATA_CARD.md     what the data is, how it is organised, limitations, ethics
+docs/            DATA_CARD.md (what the data is, limitations, ethics) and DATA_LICENSE.md (CC BY 4.0)
+requirements/    optional dependency lists: video.txt (download videos), mllm.txt (run MLLMs), base.txt
 ```
 
 ## Installation
@@ -48,7 +49,7 @@ pip install -e .                                              # numpy, scipy, h5
 python -m unittest discover -s tests -v                       # about 30 s; the video tests need ffmpeg
 ```
 
-Optional: `pip install -r requirements-video.txt` (downloading videos), `requirements-mllm.txt` (running MLLMs).
+Optional: `pip install -r requirements/video.txt` (downloading videos), `requirements/mllm.txt` (running MLLMs).
 
 ## Evaluating a method
 
@@ -69,7 +70,7 @@ summary = evaluate.summarize(per_key, "qf")                    # per category, p
 
 **Aligning annotations with the features.**  The full annotation file numbers queries, videos and annotators
 differently from the h5 files and splits; `sumreason.data.load_annotations_by_key("qf")` returns them under the h5 keys
-(see `data/annotations/id_mapping.json` and `DATA_CARD.md`).  Use `change_points`, not `n_frame_per_seg`, for shot lengths.
+(see `data/annotations/id_mapping.json` and `docs/DATA_CARD.md`).  Use `change_points`, not `n_frame_per_seg`, for shot lengths.
 
 **Reported statistics.**  Category cells are mean +- sample SD of the per-query F1.  *Avg.* is the mean +- SD over
 all queries (pooled).  Because the five test folds are disjoint and equal in size (5 x 12 queries), this equals the
@@ -112,7 +113,7 @@ lists the public source of each one.  The annotations are indexed by frame, so t
 frame-exactly: muted, cut to the annotated excerpt, at the original frame rate and size.
 
 ```bash
-pip install -r requirements-video.txt                           # yt-dlp (and ffmpeg + ffprobe on the PATH)
+pip install -r requirements/video.txt                           # yt-dlp (and ffmpeg + ffprobe on the PATH)
 bash scripts/video_prep/run_all.sh                              # everything below in one go
 ```
 
@@ -145,11 +146,11 @@ one or more frames.  Notes:
 ## Licence, ethics, takedown
 
 * Code: MIT (`LICENSE`).  Annotations, splits, queries, features and stored model outputs: CC BY 4.0
-  (`DATA_LICENSE.md`).  The source videos and any frames are not covered by these licences and are not distributed.
+  (`docs/DATA_LICENSE.md`).  The source videos and any frames are not covered by these licences and are not distributed.
 * The release contains annotations, features and source URLs only.  Annotator identities are not included
   (annotators are numbered; the category-vote file uses unrelated pseudonyms).
 * If you are the owner of a source video and want it removed from the manifest and the features, open an issue or
-  contact the maintainers (see `DATA_CARD.md`).
+  contact the maintainers (see `docs/DATA_CARD.md`).
 
 ## Citation
 

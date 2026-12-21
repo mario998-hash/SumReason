@@ -1,5 +1,5 @@
 [![arXiv](https://img.shields.io/badge/arXiv-Paper-B31B1B?logo=arxiv&logoColor=white)](https://arxiv.org/abs/XXXX.XXXXX)
-[![DOI](https://img.shields.io/badge/DOI-Paper-blue)](https://doi.org/YOUR_DOI)
+[![DOI](https://img.shields.io/badge/DOI-Paper-blue)](https://doi.org/10.5281/zenodo.25482054)
 [![ICLR 2027](https://img.shields.io/badge/ICLR_2027-Accepted-success)](https://iclr.cc/Conferences/2027)
 [![GOATS Lab](https://img.shields.io/badge/GOATS-Lab-008080)](https://cis.haifa.ac.il/staff/alaa-maalouf/)
 

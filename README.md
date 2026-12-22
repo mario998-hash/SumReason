@@ -1,4 +1,4 @@
-[![arXiv](https://img.shields.io/badge/arXiv-Paper-B31B1B?logo=arxiv&logoColor=white)](https://arxiv.org/abs/XXXX.XXXXX)
+[![arXiv](https://img.shields.io/badge/arXiv-Paper-B31B1B?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.35415)
 [![DOI](https://img.shields.io/badge/DOI-Paper-blue)](https://doi.org/10.5281/zenodo.25482054)
 [![ICLR 2027](https://img.shields.io/badge/ICLR_2027-Accepted-success)](https://iclr.cc/Conferences/2027)
 [![GOATS Lab](https://img.shields.io/badge/GOATS-Lab-008080)](https://cis.haifa.ac.il/staff/alaa-maalouf/)
@@ -155,10 +155,5 @@ one or more frames.  Notes:
 ## Citation
 
 ```bibtex
-@inproceedings{sumreason2027,
-  title     = {SumReason: A Benchmark for Reasoning-Driven Query-Conditioned and Standard Video Summarization},
-  author    = {TODO: author list},
-  booktitle = {International Conference on Learning Representations (ICLR)},
-  year      = {2027}
-}
+Coming soon 
 ```
